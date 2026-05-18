@@ -18,5 +18,9 @@ public class InteractiveArea : MonoBehaviour
 
     void OnTriggerEnter(Collider other){
         Interactable interactableScript = other.GetComponent<Interactable>();
+        if (interactableScript != null)
+        {
+            other.gameObject.SetActive(false);
+        }
     }
 }
