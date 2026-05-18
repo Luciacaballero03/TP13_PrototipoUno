@@ -27,6 +27,6 @@ public class InteractiveArea : MonoBehaviour
     }
 
     void OnTriggerExit (){
-        uiManagerScript.HideCartelPresioneCartelPresione();
+        uiManagerScript.HideCartelPresione();
     }
 }

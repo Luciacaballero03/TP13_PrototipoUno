@@ -13,11 +13,11 @@ public class UIManager : MonoBehaviour
     }
 
     public void ShowCartelPresione() {
-        goCartelPresione.SetSctive(true);
+        goCartelPresione.SetActive(true);
     }
 
     public void HideCartelPresione(){
-         goCartelPresione.SetSctive(false);
+         goCartelPresione.SetActive(false);
     }
 
 
