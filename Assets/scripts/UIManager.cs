@@ -9,7 +9,18 @@ public class UIManager : MonoBehaviour
     void Start()
     {
         goCartelPresione = GameObject.FindGameObjectWithTag("CartelPresione");
+        HideCartelPresione();
     }
+
+    public void ShowCartelPresione() {
+        goCartelPresione.SetSctive(true);
+    }
+
+    public void HideCartelPresione(){
+         goCartelPresione.SetSctive(false);
+    }
+
+
 
     // Update is called once per frame
     void Update()
